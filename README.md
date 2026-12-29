@@ -1,8 +1,5 @@
 # 🌌 HİKMET-İ İDRİS (The Wisdom of Idris)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Banner](assets/banner.png)
 
 **HİKMET-İ İDRİS**, insanlık tarihinin ilk muallimlerinden biri kabul edilen Hz. İdris’e (Enoş/Hermes) atfedilen kadim ilimlerin; modern astronomi, matematik ve felsefe düzleminde dijital bir izdüşümünü oluşturmayı amaçlayan kapsamlı bir dokümantasyon ve araştırma projesidir.
